@@ -48,7 +48,7 @@ export const attackRules = {
 
 export function classDef() {
   return {
-    label: "Duelist (Dragon #73)", source: "Dragon #73", src: "Dragon #73",
+    label: "Duelist", source: "Dragon #73", src: "Dragon #73",
     hitDie: 12, firstDice: 1, maxHD: 10, afterHP: 2, matrix: "fighter", save: "fighter",
     fighterCon: true, exceptionalStr: true, nonProf: -2, maxLevel: MAX_LEVEL,
     attacksPerRound: [[4, "1/1"], [9, "3/2"], [14, "2/1"], [null, "5/2"]],

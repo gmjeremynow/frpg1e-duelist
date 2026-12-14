@@ -1,4 +1,4 @@
-# Duelist (Dragon #73) for 1e FRPG, v0.2.0
+# Duelist (Dragon #73) for 1e FRPG, v0.2.1
 
 An optional class module for the 1e FRPG system for Foundry VTT (system 0.38.0 or later). It adds the duelist: a hired sword who lives by his skill in single combat, with d12 hit dice, bonuses against opponents armed with weapons, a last-ditch parry against the killing blow, and, from 10th level, a fencing school. The article presents duelists as non-player characters. Turn the module on or off in Manage Modules.
 
